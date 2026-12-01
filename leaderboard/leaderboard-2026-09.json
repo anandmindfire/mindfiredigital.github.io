@@ -1,12 +1,61 @@
 {
-  "generated_at": "2026-11-30T09:10:27.874Z",
+  "generated_at": "2026-12-01T17:09:15.442Z",
   "period": "monthly",
   "month_label": "September 2026",
   "month_key": "2026-09",
-  "total_contributors": 2,
+  "total_contributors": 3,
   "leaderboard": [
     {
       "rank": 1,
+      "username": "bighneswar-mindfire",
+      "id": 248417800,
+      "avatar_url": "https://avatars.githubusercontent.com/u/248417800?v=4",
+      "html_url": "https://github.com/bighneswar-mindfire",
+      "totalCommits": 25,
+      "totalPRs": 6,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 2,
+      "avgCommitsPerPR": 4.17,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "Ignix UI"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 2,
+        "large": 4
+      },
+      "total_score": 116,
+      "code_score": 100,
+      "community_score": 2,
+      "quality_score": 14,
+      "score_breakdown": {
+        "pr_score": 50,
+        "commits_score": 50,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 0,
+        "issue_comments_score": 2,
+        "projects_score": 0,
+        "tests_score": 0,
+        "docs_score": 2,
+        "mentor_score": 0,
+        "zero_revisions_score": 12,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 2,
+        "issue_comments_total": 2
+      },
+      "lastActiveDays": 0
+    },
+    {
+      "rank": 2,
       "username": "Rituparna158",
       "id": 253198538,
       "avatar_url": "https://avatars.githubusercontent.com/u/253198538?v=4",
@@ -55,7 +104,7 @@
       "lastActiveDays": null
     },
     {
-      "rank": 2,
+      "rank": 3,
       "username": "ipsitam-07",
       "id": 253717200,
       "avatar_url": "https://avatars.githubusercontent.com/u/253717200?v=4",
