@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T22:51:35.848Z",
+  "generated_at": "2026-12-04T02:28:42.482Z",
   "period": "monthly",
   "month_label": "July 2026",
   "month_key": "2026-07",
-  "total_contributors": 8,
+  "total_contributors": 11,
   "leaderboard": [
     {
       "rank": 1,
@@ -104,7 +104,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 7
+      "lastActiveDays": 9
     },
     {
       "rank": 3,
@@ -153,7 +153,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 7
+      "lastActiveDays": 9
     },
     {
       "rank": 4,
@@ -207,6 +207,55 @@
     },
     {
       "rank": 5,
+      "username": "Bhupesh-MS",
+      "id": 120394376,
+      "avatar_url": "https://avatars.githubusercontent.com/u/120394376?v=4",
+      "html_url": "https://github.com/Bhupesh-MS",
+      "totalCommits": 15,
+      "totalPRs": 1,
+      "totalPRReviewsGiven": 16,
+      "totalCodeReviewComments": 4,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 1,
+      "avgCommitsPerPR": 15,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "ADAC (Architecture Diagram as Code)"
+      ],
+      "newProjectsThisMonth": 1,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 0,
+        "large": 1
+      },
+      "total_score": 102,
+      "code_score": 91,
+      "community_score": 11,
+      "quality_score": 0,
+      "score_breakdown": {
+        "pr_score": 9,
+        "commits_score": 30,
+        "pr_reviews_score": 48,
+        "code_comments_score": 4,
+        "issues_opened_score": 0,
+        "issue_comments_score": 1,
+        "projects_score": 10,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 0,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 1,
+        "issue_comments_total": 1
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 6,
       "username": "ipsitam-07",
       "id": 253717200,
       "avatar_url": "https://avatars.githubusercontent.com/u/253717200?v=4",
@@ -255,7 +304,56 @@
       "lastActiveDays": null
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "username": "GopalPatidar36",
+      "id": 172267144,
+      "avatar_url": "https://avatars.githubusercontent.com/u/172267144?v=4",
+      "html_url": "https://github.com/GopalPatidar36",
+      "totalCommits": 17,
+      "totalPRs": 0,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 0,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "ADAC (Architecture Diagram as Code)"
+      ],
+      "newProjectsThisMonth": 1,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "total_score": 44,
+      "code_score": 34,
+      "community_score": 10,
+      "quality_score": 0,
+      "score_breakdown": {
+        "pr_score": 0,
+        "commits_score": 34,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 0,
+        "issue_comments_score": 0,
+        "projects_score": 10,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 0,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 8,
       "username": "ParasMindfire",
       "id": 193932396,
       "avatar_url": "https://avatars.githubusercontent.com/u/193932396?v=4",
@@ -302,10 +400,59 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 16
+      "lastActiveDays": 18
     },
     {
-      "rank": 7,
+      "rank": 9,
+      "username": "GopalPatidar1",
+      "id": 188957293,
+      "avatar_url": "https://avatars.githubusercontent.com/u/188957293?v=4",
+      "html_url": "https://github.com/GopalPatidar1",
+      "totalCommits": 1,
+      "totalPRs": 1,
+      "totalPRReviewsGiven": 2,
+      "totalCodeReviewComments": 2,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 1,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "ADAC (Architecture Diagram as Code)"
+      ],
+      "newProjectsThisMonth": 1,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 0,
+        "large": 1
+      },
+      "total_score": 29,
+      "code_score": 19,
+      "community_score": 10,
+      "quality_score": 0,
+      "score_breakdown": {
+        "pr_score": 9,
+        "commits_score": 2,
+        "pr_reviews_score": 6,
+        "code_comments_score": 2,
+        "issues_opened_score": 0,
+        "issue_comments_score": 0,
+        "projects_score": 10,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 0,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 10,
       "username": "prakhartripath0001",
       "id": 110407222,
       "avatar_url": "https://avatars.githubusercontent.com/u/110407222?v=4",
@@ -354,12 +501,12 @@
       "lastActiveDays": null
     },
     {
-      "rank": 8,
+      "rank": 11,
       "username": "uzerjamal-mfsi",
       "id": 220164293,
       "avatar_url": "https://avatars.githubusercontent.com/u/220164293?v=4",
       "html_url": "https://github.com/uzerjamal-mfsi",
-      "totalCommits": 0,
+      "totalCommits": 2,
       "totalPRs": 0,
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
@@ -376,13 +523,13 @@
         "medium": 0,
         "large": 0
       },
-      "total_score": 8,
-      "code_score": 0,
+      "total_score": 12,
+      "code_score": 4,
       "community_score": 8,
       "quality_score": 0,
       "score_breakdown": {
         "pr_score": 0,
-        "commits_score": 0,
+        "commits_score": 4,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
         "issues_opened_score": 8,
