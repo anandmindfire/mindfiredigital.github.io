@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:40:20.511Z",
+  "generated_at": "2026-12-07T09:10:17.714Z",
   "period": "monthly",
   "month_label": "September 2025",
   "month_key": "2025-09",
@@ -201,7 +201,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 11
+      "lastActiveDays": 12
     },
     {
       "rank": 5,
@@ -559,7 +559,7 @@
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
       "totalIssuesOpened": 0,
-      "totalIssueComments": 2,
+      "totalIssueComments": 1,
       "avgCommitsPerPR": 0,
       "projectsWorkingOn": 1,
       "projects": [
@@ -571,9 +571,9 @@
         "medium": 0,
         "large": 0
       },
-      "total_score": 18,
+      "total_score": 17,
       "code_score": 6,
-      "community_score": 12,
+      "community_score": 11,
       "quality_score": 0,
       "score_breakdown": {
         "pr_score": 0,
@@ -581,7 +581,7 @@
         "pr_reviews_score": 0,
         "code_comments_score": 0,
         "issues_opened_score": 0,
-        "issue_comments_score": 2,
+        "issue_comments_score": 1,
         "projects_score": 10,
         "tests_score": 0,
         "docs_score": 0,
@@ -592,8 +592,8 @@
       "capped_counts": {
         "issues_opened": 0,
         "issues_total": 0,
-        "issue_comments": 2,
-        "issue_comments_total": 2
+        "issue_comments": 1,
+        "issue_comments_total": 1
       },
       "lastActiveDays": null
     },

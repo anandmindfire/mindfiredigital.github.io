@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:40:20.599Z",
+  "generated_at": "2026-12-07T09:10:17.806Z",
   "period": "monthly",
   "month_label": "July 2026",
   "month_key": "2026-07",
@@ -28,10 +28,10 @@
         "medium": 3,
         "large": 27
       },
-      "total_score": 709,
+      "total_score": 711,
       "code_score": 687,
       "community_score": 20,
-      "quality_score": 2,
+      "quality_score": 4,
       "score_breakdown": {
         "pr_score": 269,
         "commits_score": 418,
@@ -43,7 +43,7 @@
         "tests_score": 1,
         "docs_score": 1,
         "mentor_score": 0,
-        "zero_revisions_score": 0,
+        "zero_revisions_score": 2,
         "impact_bonus_score": 0
       },
       "capped_counts": {
@@ -62,7 +62,7 @@
       "html_url": "https://github.com/anandmindfire",
       "totalCommits": 89,
       "totalPRs": 30,
-      "totalPRReviewsGiven": 50,
+      "totalPRReviewsGiven": 49,
       "totalCodeReviewComments": 6,
       "totalIssuesOpened": 0,
       "totalIssueComments": 0,
@@ -80,14 +80,14 @@
         "medium": 3,
         "large": 22
       },
-      "total_score": 646,
-      "code_score": 578,
+      "total_score": 643,
+      "code_score": 575,
       "community_score": 10,
       "quality_score": 58,
       "score_breakdown": {
         "pr_score": 244,
         "commits_score": 178,
-        "pr_reviews_score": 150,
+        "pr_reviews_score": 147,
         "code_comments_score": 6,
         "issues_opened_score": 0,
         "issue_comments_score": 0,
@@ -104,7 +104,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 11
+      "lastActiveDays": 12
     },
     {
       "rank": 3,
@@ -153,7 +153,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 11
+      "lastActiveDays": 12
     },
     {
       "rank": 4,
@@ -400,7 +400,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 20
+      "lastActiveDays": 21
     },
     {
       "rank": 9,
@@ -547,7 +547,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 2
+      "lastActiveDays": 3
     }
   ]
 }
