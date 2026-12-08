@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:10:17.992Z",
+  "generated_at": "2026-12-08T12:26:42.108Z",
   "scoring_weights": {
     "COMMIT": 2,
     "PR_REVIEW_GIVEN": 3,
@@ -21,7 +21,7 @@
       "id": 155735575,
       "avatar_url": "https://avatars.githubusercontent.com/u/155735575?v=4",
       "html_url": "https://github.com/anandmindfire",
-      "lastActiveDays": 12,
+      "lastActiveDays": 13,
       "commits": [
         "2024-08-21T09:32:02Z",
         "2024-08-21T06:22:58Z",
@@ -3841,6 +3841,7 @@
         "2026-07-23T05:07:46Z",
         "2026-07-23T05:07:13Z",
         "2026-07-23T05:04:07Z",
+        "2026-07-23T05:03:20Z",
         "2026-07-23T05:02:40Z",
         "2026-07-23T04:53:30Z",
         "2026-07-23T04:52:46Z",
@@ -4064,7 +4065,7 @@
       "id": 253181559,
       "avatar_url": "https://avatars.githubusercontent.com/u/253181559?v=4",
       "html_url": "https://github.com/sobhan-s",
-      "lastActiveDays": 0,
+      "lastActiveDays": 1,
       "commits": [
         "2026-05-25T13:03:36Z",
         "2026-05-22T15:11:16Z",
@@ -10062,7 +10063,7 @@
       "id": 193932396,
       "avatar_url": "https://avatars.githubusercontent.com/u/193932396?v=4",
       "html_url": "https://github.com/ParasMindfire",
-      "lastActiveDays": 21,
+      "lastActiveDays": 22,
       "commits": [
         "2025-06-27T07:51:24Z",
         "2025-06-27T07:47:28Z",
@@ -11950,7 +11951,7 @@
           "d": "2026-07-23T05:03:36Z",
           "pts": 9,
           "c": "large",
-          "zr": true,
+          "zr": false,
           "t": false,
           "doc": false
         },
@@ -12162,7 +12163,7 @@
       "id": 182347241,
       "avatar_url": "https://avatars.githubusercontent.com/u/182347241?v=4",
       "html_url": "https://github.com/anujmindfire",
-      "lastActiveDays": 12,
+      "lastActiveDays": 13,
       "commits": [
         "2026-08-14T11:26:01Z",
         "2026-08-14T11:06:39Z",
@@ -20261,7 +20262,7 @@
       "id": 248417800,
       "avatar_url": "https://avatars.githubusercontent.com/u/248417800?v=4",
       "html_url": "https://github.com/bighneswar-mindfire",
-      "lastActiveDays": 4,
+      "lastActiveDays": 5,
       "commits": [
         "2026-09-16T06:01:01Z",
         "2026-09-15T18:33:44Z",
@@ -22071,7 +22072,7 @@
       "id": 220164293,
       "avatar_url": "https://avatars.githubusercontent.com/u/220164293?v=4",
       "html_url": "https://github.com/uzerjamal-mfsi",
-      "lastActiveDays": 3,
+      "lastActiveDays": 4,
       "commits": [
         "2026-12-03T07:17:02Z",
         "2026-12-03T07:16:33Z",
@@ -25624,6 +25625,7 @@
         "2025-11-25T19:22:51Z",
         "2025-11-10T18:34:51Z",
         "2025-11-11T14:23:25Z",
+        "2025-09-30T19:37:57Z",
         "2025-09-30T20:03:05Z"
       ],
       "projectFirsts": [
