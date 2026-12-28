@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:01:08.770Z",
+  "generated_at": "2026-12-28T06:32:02.647Z",
   "period": "monthly",
   "month_label": "January 2026",
   "month_key": "2026-01",
@@ -106,7 +106,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 32
+      "lastActiveDays": null
     },
     {
       "rank": 3,
@@ -499,7 +499,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 12
+      "lastActiveDays": 13
     }
   ]
 }
