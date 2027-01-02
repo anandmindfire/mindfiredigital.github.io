@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:01:56.111Z",
+  "generated_at": "2027-01-02T06:31:16.416Z",
   "period": "monthly",
   "month_label": "October 2025",
   "month_key": "2025-10",
@@ -742,7 +742,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 17
+      "lastActiveDays": 18
     }
   ]
 }
